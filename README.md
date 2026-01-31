@@ -1,7 +1,7 @@
-# BeepBox
+# WOLBOX
 
-BeepBox is an online tool for sketching and sharing instrumental melodies.
-Try it out [here](https://www.beepbox.co)!
+WOLBOX is an Fan-online tool for sketching and sharing instrumental melodies.
+Try it out [here](https://www.WOLBOX.co)!
 
 All song data is packaged into the URL at the top of your browser. When you make
 changes to the song, the URL is updated to reflect your changes. When you are
@@ -13,7 +13,7 @@ valuable and have the means, any gratuity via
 [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=QZJTX9GRYEV9N&currency_code=USD)
 would be appreciated!
 
-BeepBox is developed by [John Nesky](https://johnnesky.com/). This source code
+BeepBox is developed by [Janis Nato](https://x.com/WindowsOfLive). This source code
 is available under the [MIT license](LICENSE.md).
 
 ## Synthesizer library
